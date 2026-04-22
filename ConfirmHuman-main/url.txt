@@ -1,4 +1,0 @@
-Contains the URL to the solution of Task3 
-
-
-https://plato-confirm-human.azurewebsites.net/
